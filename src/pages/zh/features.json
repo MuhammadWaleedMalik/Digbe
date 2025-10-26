@@ -1,0 +1,49 @@
+
+{
+  "hero": {
+    "title": "{website.name} 功能",
+    "subtitle": "通过尖端解决方案增强矿业可持续性"
+  },
+  "features": {
+    "title": "我们的功能",
+    "categories": ["可持续性跟踪", "利益相关者参与", "合规性管理", "数据分析"],
+    "items": [
+      {
+        "id": 1,
+        "title": "实时可持续性监控",
+        "description": "实时跟踪水资源使用和排放等环境指标。\n自动化报告轻松满足全球ESG标准。\n自定义仪表板适应您矿场的独特需求。\n移动访问确保随时随地管理。",
+        "author": "Lucas Andrade",
+        "date": "2025年9月15日",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn9GcT7LbNJ1YEMo7XBqHI_rZLvBBLxnABQsKseOQ&s",
+        "category": "可持续性跟踪"
+      },
+      {
+        "id": 2,
+        "title": "利益相关者沟通平台",
+        "description": "便于与社区和投资者的透明沟通。\n轻松映射并加强当地关系。\n在线目录保持利益相关者连接。\n移动更新提供实时参与。",
+        "author": "Isabella Rossi",
+        "date": "2025年9月14日",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn9GcTUao6cSb0AIKWntzW4jm7gCY5d-dZS3cYKyg&s",
+        "category": "利益相关者参与"
+      },
+      {
+        "id": 3,
+        "title": "自动化合规性检查",
+        "description": "自动化检查符合25+全球ESG标准。\n定期备份的 sécurisé 数据存储。\n接收即将到来的监管截止日期警报。\n轻松确保法律遵循。",
+        "author": "David Li",
+        "date": "2025年9月13日",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn9GcRhg2K8pw24AaxhXYD94CwmJyuvLwL09ORzWQ&s",
+        "category": "合规性管理"
+      },
+      {
+        "id": 4,
+        "title": "高级数据分析",
+        "description": "通过高级分析预测可持续性趋势。\n可视化复杂数据集以获得更好洞察。\n与行业同行基准测试性能。\n通过可操作数据赋能决策。",
+        "author": "Chloe Nguyen",
+        "date": "2025年9月12日",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn9GcQScjmMXuwO4l8AJ-X6r8kLJcsecyokVB8v5w&s",
+        "category": "数据分析"
+      }
+    ]
+  }
+}

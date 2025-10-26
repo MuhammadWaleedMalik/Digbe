@@ -1,0 +1,252 @@
+{
+  "page1": {
+    "title": "Your dedicated mining ESG and data platform.",
+    "subtitle": "Digbee helps mining companies successfully measure, manage and disclose their ESG ratings.",
+    "description": "And offers investors and other stakeholders greater transparency and accuracy in evaluating mining data. ",
+    "cta1": {
+      "text": "WHY CHOOSE US?",
+      "to": "/about"
+    },
+    "cta2": {
+      "text": "Learn More",
+      "to": "/about"
+    }
+  },
+  "page2": {
+    "title": "Our Products & Solutions",
+    "features": [
+      {
+        "title": "Comprehensive Analytics",
+        "description": "A free-to-access, online tool that allows mining companies of all sizes to disclose their ESG activities to a set of mining-specific, right-sized and future-looking ESG frameworks – mapped to 25+ global standards and endorsed by leading stakeholders.",
+        "image": "https://digbee.com/assets/cardDigbeeESG-f635dbf4.png",
+        "cta": {
+          "text": "Explore Analytics",
+          "to": "/analytics"
+        }
+      },
+      {
+        "title": "Seamless Integration",
+        "description": "Easily connect with your existing systems and tools to streamline your ESG data management and reporting processes.",
+        "image": "",
+        "cta": {
+          "text": "View Integrations",
+          "to": "/analytics"
+        }
+      }
+   
+    ]
+  },
+  "page3": {
+    "title": "Recent Mining ESG Disclosures",
+    "partners": [
+      {
+        "name": "Company A",
+        "logo": ""
+      },
+      {
+        "name": "Company B",
+        "logo": ""
+      },
+      {
+        "name": "Company C",
+        "logo": ""
+      },
+      {
+        "name": "Company D",
+        "logo": ""
+      },
+      {
+        "name": "Company E",
+        "logo": ""
+      },
+      {
+        "name": "Company F",
+        "logo": ""
+      },
+      {
+        "name": "Company G",
+        "logo": ""
+      },
+      {
+        "name": "Company H",
+        "logo": ""
+      },
+      {
+        "name": "Company I",
+        "logo": ""
+      },
+      {
+        "name": "Company J",
+        "logo": ""
+      },
+      {
+        "name": "Company K",
+        "logo": ""
+      },
+      {
+        "name": "Company L",
+        "logo": ""
+      }
+    ]
+  },
+  "page4": {
+    "title": "What Our Clients Say",
+    "testimonials": [
+      {
+        "name": "John Smith",
+        "role": "CEO, TechCorp",
+        "comment": "This platform transformed our business operations and significantly improved our efficiency.",
+        "image": ""
+      },
+      {
+        "name": "Sarah Johnson",
+        "role": "CTO, Innovate Inc",
+        "comment": "The support team is exceptional and the platform is incredibly reliable.",
+        "image": ""
+      },
+      {
+        "name": "Michael Brown",
+        "role": "Operations Director, Global Solutions",
+        "comment": "We've seen a 40% increase in productivity since implementing this solution.",
+        "image": ""
+      },
+      {
+        "name": "Emily Davis",
+        "role": "IT Manager, FutureTech",
+        "comment": "The seamless integration capabilities saved us countless hours of manual work.",
+        "image": ""
+      },
+      {
+        "name": "David Wilson",
+        "role": "Finance Director, Enterprise Co",
+        "comment": "The ROI was evident within the first quarter of using this platform.",
+        "image": ""
+      }
+    ]
+  },
+  "page5": {
+    "title": "How Can We Help You?",
+    "options": [
+      {
+        "title": "I'm a Mining Company",
+        "description": "Solutions tailored for mining operations of all sizes.",
+        "icon": "",
+        "cta": {
+          "text": "Explore Mining Solutions",
+          "to": "/mining"
+        }
+      },
+      {
+        "title": "I'm an Investor",
+        "description": "Tools and insights for investment professionals.",
+        "icon": "",
+        "cta": {
+          "text": "View Investor Resources",
+          "to": "/investor"
+        }
+      }
+    ]
+  },
+  "page6": {
+    "title": "What is it?    Digbee’s ESG disclosure and rating platform for the mining sector",
+    "points": [
+      {
+        "text": "Obtain a fit-for-purpose blueprint to guide your ESG roadmap"
+      },
+      {
+        "text": "Easily disclose your mining company's ESG activities"
+      },
+      {
+        "text": "Gain an independent and credible assessment"
+      },
+      {
+        "text": "Communicate with investors and unlock access to capital"
+      },
+      {
+        "text": "Track & compare your company's ESG performance"
+      }
+    ]
+  },
+  "page7": {
+    "title": "Latest from the world of Mining ESG",
+    "blogs": [
+      {
+        "title": "The False Promises of Sustainability Reports for Smaller Mining Companies: A Call for Purpose and Transparency",
+        "date": "July 15, 2023",
+        "excerpt": "Sustainability reports in mining often lack standardization, clear metrics, and balanced transparency. Instead of offering real insights, they tend to serve as internal marketing tools. For these reports to build trust and value, companies need clear goals, honest reporting, and industry-wide standards.",
+        "image": "",
+        "readTime": "5 min read",
+        "url": "/blogs"
+      }
+    ]
+  },
+  "page8": {
+    "title": "Hungry for more?",
+    "subtitle": "The Digbee content hub is your source for all content related to mining ESG.",
+    "cta": {
+      "text": "Start Your Journey",
+      "to": "/signup"
+    }
+  },
+  "page9": {
+    "title": "Subscribe to our monthly ‘Better Mining’ newsletter",
+    "subtitle": "Receive free monthly email updates on mining ESG, sustainability, and more.",
+    "cta": {
+      "text": "Subscribe",
+      "to": "/signup"
+    }
+  },
+  "page10": {
+    "title": "Our Stakeholders",
+    "stakeholders": [
+      {
+        "name": "Stakeholder 1",
+        "logo": ""
+      },
+      {
+        "name": "Stakeholder 2",
+        "logo": ""
+      },
+      {
+        "name": "Stakeholder 3",
+        "logo": ""
+      },
+      {
+        "name": "Stakeholder 4",
+        "logo": ""
+      },
+      {
+        "name": "Stakeholder 5",
+        "logo": ""
+      },
+      {
+        "name": "Stakeholder 6",
+        "logo": ""
+      },
+      {
+        "name": "Stakeholder 7",
+        "logo": ""
+      },
+      {
+        "name": "Stakeholder 8",
+        "logo": ""
+      },
+      {
+        "name": "Stakeholder 9",
+        "logo": ""
+      },
+      {
+        "name": "Stakeholder 10",
+        "logo": ""
+      },
+      {
+        "name": "Stakeholder 11",
+        "logo": ""
+      },
+      {
+        "name": "Stakeholder 12",
+        "logo": ""
+      }
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "logoAlt": "Digbee Logo",
+  "nav": {
+    "newsEvents": "News & Events",
+    "about": "About",
+    "faqs": "FAQs",
+    "pricing": "Pricing",
+    "support": "Support",
+    "contact": "Contact",
+    "home": "Home",
+    "exploreMiningData": "Explore Mining Data",
+    "exploreDigbeeESG": "Explore Digbee ESG",
+    "signup": "Sign Up",
+    "login": "Login",
+    "whyOrganizationsUseDigbee": "Why Organisations Use Us",
+    "bookADemo": "Book a Demo",
+    "registerForFree": "Register for Free",
+    "logout": "Logout"
+  },
+  "languageSelector": {
+    "heading": "Languages",
+    "changeLanguageLabel": "Change Language"
+  }
+}

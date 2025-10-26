@@ -1,0 +1,251 @@
+{
+  "page1": {
+    "title": "Tu plataforma dedicada de ESG y datos mineros.",
+    "subtitle": "Digbee ayuda a las empresas mineras a medir, gestionar y divulgar con éxito sus calificaciones ESG.",
+    "description": "Y ofrece a los inversores y otras partes interesadas mayor transparencia y precisión al evaluar datos mineros.",
+    "cta1": {
+      "text": "¿POR QUÉ ELEGIRNOS?",
+      "to": "/about"
+    },
+    "cta2": {
+      "text": "Más información",
+      "to": "/about"
+    }
+  },
+  "page2": {
+    "title": "Nuestros productos y soluciones",
+    "features": [
+      {
+        "title": "Análisis integral",
+        "description": "Una herramienta en línea de acceso gratuito que permite a empresas mineras de todos los tamaños divulgar sus actividades ESG a un conjunto de marcos ESG específicos para la minería, bien dimensionados y orientados al futuro – mapeados a más de 25 estándares globales y respaldados por partes interesadas líderes.",
+        "image": "https://digbee.com/assets/cardDigbeeESG-f635dbf4.png",
+        "cta": {
+          "text": "Explorar análisis",
+          "to": "/analytics"
+        }
+      },
+      {
+        "title": "Integración perfecta",
+        "description": "Conéctate fácilmente con tus sistemas y herramientas existentes para optimizar la gestión y el reporte de datos ESG.",
+        "image": "",
+        "cta": {
+          "text": "Ver integraciones",
+          "to": "/analytics"
+        }
+      }
+    ]
+  },
+  "page3": {
+    "title": "Divulgaciones recientes de ESG minero",
+    "partners": [
+      {
+        "name": "Compañía A",
+        "logo": ""
+      },
+      {
+        "name": "Compañía B",
+        "logo": ""
+      },
+      {
+        "name": "Compañía C",
+        "logo": ""
+      },
+      {
+        "name": "Compañía D",
+        "logo": ""
+      },
+      {
+        "name": "Compañía E",
+        "logo": ""
+      },
+      {
+        "name": "Compañía F",
+        "logo": ""
+      },
+      {
+        "name": "Compañía G",
+        "logo": ""
+      },
+      {
+        "name": "Compañía H",
+        "logo": ""
+      },
+      {
+        "name": "Compañía I",
+        "logo": ""
+      },
+      {
+        "name": "Compañía J",
+        "logo": ""
+      },
+      {
+        "name": "Compañía K",
+        "logo": ""
+      },
+      {
+        "name": "Compañía L",
+        "logo": ""
+      }
+    ]
+  },
+  "page4": {
+    "title": "Lo que dicen nuestros clientes",
+    "testimonials": [
+      {
+        "name": "John Smith",
+        "role": "CEO, TechCorp",
+        "comment": "Esta plataforma transformó nuestras operaciones comerciales y mejoró significativamente nuestra eficiencia.",
+        "image": ""
+      },
+      {
+        "name": "Sarah Johnson",
+        "role": "CTO, Innovate Inc",
+        "comment": "El equipo de soporte es excepcional y la plataforma es increíblemente confiable.",
+        "image": ""
+      },
+      {
+        "name": "Michael Brown",
+        "role": "Director de Operaciones, Global Solutions",
+        "comment": "Hemos visto un aumento del 40% en la productividad desde que implementamos esta solución.",
+        "image": ""
+      },
+      {
+        "name": "Emily Davis",
+        "role": "Gerente de TI, FutureTech",
+        "comment": "Las capacidades de integración perfecta nos ahorraron innumerables horas de trabajo manual.",
+        "image": ""
+      },
+      {
+        "name": "David Wilson",
+        "role": "Director Financiero, Enterprise Co",
+        "comment": "El ROI fue evidente dentro del primer trimestre de usar esta plataforma.",
+        "image": ""
+      }
+    ]
+  },
+  "page5": {
+    "title": "¿Cómo podemos ayudarte?",
+    "options": [
+      {
+        "title": "Soy una empresa minera",
+        "description": "Soluciones adaptadas para operaciones mineras de todos los tamaños.",
+        "icon": "",
+        "cta": {
+          "text": "Explorar soluciones mineras",
+          "to": "/mining"
+        }
+      },
+      {
+        "title": "Soy inversor",
+        "description": "Herramientas e insights para profesionales de inversión.",
+        "icon": "",
+        "cta": {
+          "text": "Ver recursos para inversores",
+          "to": "/investor"
+        }
+      }
+    ]
+  },
+  "page6": {
+    "title": "¿Qué es? Plataforma de divulgación y evaluación ESG de Digbee para el sector minero",
+    "points": [
+      {
+        "text": "Obtener un plan detallado adecuado para guiar tu hoja de ruta ESG"
+      },
+      {
+        "text": "Divulgar fácilmente las actividades ESG de tu empresa minera"
+      },
+      {
+        "text": "Obtener una evaluación independiente y creíble"
+      },
+      {
+        "text": "Comunicarte con inversores y desbloquear acceso a capital"
+      },
+      {
+        "text": "Rastrear y comparar el desempeño ESG de tu empresa"
+      }
+    ]
+  },
+  "page7": {
+    "title": "Lo último del mundo de ESG minero",
+    "blogs": [
+      {
+        "title": "Las falsas promesas de los informes de sostenibilidad para las pequeñas empresas mineras: un llamado a la transparencia y el propósito",
+        "date": "15 de julio de 2023",
+        "excerpt": "Los informes de sostenibilidad en la minería a menudo carecen de estandarización, métricas claras y transparencia equilibrada. En lugar de ofrecer insights reales, tienden a servir como herramientas de marketing internas. Para que estos informes generen confianza y valor, las empresas necesitan objetivos claros, reportes honestos y estándares industriales.",
+        "image": "",
+        "readTime": "5 min de lectura",
+        "url": "/blogs"
+      }
+    ]
+  },
+  "page8": {
+    "title": "¿Quieres saber más?",
+    "subtitle": "El centro de contenido de Digbee es tu fuente de todo el contenido relacionado con ESG minero.",
+    "cta": {
+      "text": "Comienza tu viaje",
+      "to": "/signup"
+    }
+  },
+  "page9": {
+    "title": "Suscríbete a nuestro boletín mensual 'Mejor Minería'",
+    "subtitle": "Recibe actualizaciones mensuales gratuitas por correo electrónico sobre ESG minero, sostenibilidad y más.",
+    "cta": {
+      "text": "Suscribirse",
+      "to": "/signup"
+    }
+  },
+  "page10": {
+    "title": "Nuestros interesados",
+    "stakeholders": [
+      {
+        "name": "Interesado 1",
+        "logo": ""
+      },
+      {
+        "name": "Interesado 2",
+        "logo": ""
+      },
+      {
+        "name": "Interesado 3",
+        "logo": ""
+      },
+      {
+        "name": "Interesado 4",
+        "logo": ""
+      },
+      {
+        "name": "Interesado 5",
+        "logo": ""
+      },
+      {
+        "name": "Interesado 6",
+        "logo": ""
+      },
+      {
+        "name": "Interesado 7",
+        "logo": ""
+      },
+      {
+        "name": "Interesado 8",
+        "logo": ""
+      },
+      {
+        "name": "Interesado 9",
+        "logo": ""
+      },
+      {
+        "name": "Interesado 10",
+        "logo": ""
+      },
+      {
+        "name": "Interesado 11",
+        "logo": ""
+      },
+      {
+        "name": "Interesado 12",
+        "logo": ""
+      }
+    ]
+  }
+}

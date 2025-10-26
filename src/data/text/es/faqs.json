@@ -1,0 +1,86 @@
+{
+  "lastUpdated": "Última actualización: 15 de septiembre de 2025",
+  "sections": [
+    {
+      "title": "1. Introducción",
+      "faqs": [
+        {
+          "question": "¿Qué es Digbee?",
+          "answer": "Digbee es una plataforma tecnológica dedicada a la industria minera, que ofrece servicios para mejorar la divulgación de ESG (ambiental, social y de gobernanza), la mitigación de riesgos y la transparencia. Nuestro producto insignia, Digbee ESG, proporciona marcos de informes ESG respaldados por la industria, junto con herramientas como una base de datos minera completa, gestión de presentaciones y soluciones personalizadas para mejorar la sostenibilidad y el cumplimiento en las operaciones mineras."
+        },
+        {
+          "question": "¿Cómo se actualizan los Términos de Servicio?",
+          "answer": "Los Términos de Servicio pueden actualizarse periódicamente. Los términos revisados se publicarán en https://digbee.com/terms. El uso continuo de los servicios de Digbee implica la aceptación de los términos actualizados. Los cambios significativos se comunicarán a través del área de inicio de sesión de la plataforma o la dirección de correo electrónico registrada."
+        }
+      ]
+    },
+    {
+      "title": "2. Sobre Nuestros Servicios",
+      "faqs": [
+        {
+          "question": "¿Cuáles son los principales servicios que ofrece Digbee?",
+          "answer": "Digbee ofrece la plataforma Digbee ESG para divulgaciones ESG estandarizadas, una base de datos minera completa para perfiles de proyectos y empresas, herramientas de mitigación de riesgos y soluciones para mejorar la transparencia. Estos servicios apoyan a las empresas mineras en la consecución de sostenibilidad y cumplimiento. Para más detalles, visita https://digbee.com."
+        },
+        {
+          "question": "¿Cómo se modifican las funciones de los servicios?",
+          "answer": "Digbee se reserva el derecho, a su sola discreción, de actualizar, mantener, modificar, añadir, eliminar o mejorar los servicios para mejorar la experiencia del usuario o introducir nuevas funciones. Si un cambio afecta significativamente los servicios, los usuarios pueden ser notificados con antelación."
+        }
+      ]
+    },
+    {
+      "title": "3. Cuenta y Uso",
+      "faqs": [
+        {
+          "question": "¿Qué información se requiere para crear una cuenta?",
+          "answer": "Para crear una cuenta, debes proporcionar información precisa, incluyendo tu nombre, detalles de la empresa, dirección de correo electrónico y, para ciertos servicios, información financiera o relacionada con el cumplimiento para cumplir con los requisitos regulatorios. Esta información asegura el cumplimiento de los estándares de la industria y los procedimientos de 'Conozca a su Cliente'."
+        },
+        {
+          "question": "¿Cómo se gestiona la seguridad de la cuenta?",
+          "answer": "Tú eres responsable de la seguridad de tu cuenta. Establece una contraseña fuerte y no la compartas con terceros. Digbee no es responsable de acciones no autorizadas o pérdidas derivadas de la información de la cuenta compartida. Si sospechas de una brecha de seguridad, contacta a support@digbee.com inmediatamente."
+        },
+        {
+          "question": "¿Cómo puedo cancelar el servicio?",
+          "answer": "Puedes terminar el servicio con un aviso por escrito de 30 días a través de tu cuenta o contactando a support@digbee.com. Las tarifas del período de servicio actual no son reembolsables. Tras la terminación, el acceso a tu cuenta y los datos relacionados finalizará inmediatamente."
+        },
+        {
+          "question": "¿Cómo funciona el proceso de presentación de ESG?",
+          "answer": "El proceso de presentación de ESG de Digbee permite a las empresas mineras registradas seleccionar cuestionarios según las etapas del proyecto (por ejemplo, exploración, desarrollo), aceptar los términos y completar presentaciones guiadas. La plataforma apoya la entrada y evaluación de datos, con soporte disponible en support@digbee.com."
+        },
+        {
+          "question": "¿Qué es la Política de Uso Aceptable?",
+          "answer": "La Política de Uso Aceptable establece las reglas para el uso adecuado de los servicios de Digbee, prohibiendo actividades ilegales, violaciones de derechos o la carga de códigos maliciosos. Revisa la política en https://digbee.com/legal/aup. Todos los usuarios deben cumplir con esta política."
+        }
+      ]
+    },
+    {
+      "title": "4. Tarifas y Pagos",
+      "faqs": [
+        {
+          "question": "¿Cómo se facturan las tarifas de servicio?",
+          "answer": "Las tarifas de servicio incluyen tarifas de suscripción (mensuales o anuales) y posibles tarifas basadas en transacciones para servicios específicos. Las tarifas se cobran en dólares estadounidenses, con detalles disponibles en https://digbee.com. La facturación se realiza periódicamente según el término seleccionado."
+        },
+        {
+          "question": "¿Las suscripciones se renuevan automáticamente?",
+          "answer": "Sí, las suscripciones se renuevan automáticamente a menos que se cancelen. La cancelación puede realizarse a través de tu cuenta o mediante notificación escrita a support@digbee.com. Desactivar la cuenta no cancela la suscripción."
+        }
+      ]
+    },
+    {
+      "title": "5. Propiedad Intelectual y Contenido",
+      "faqs": [
+        {
+          "question": "¿Cuáles son los derechos sobre el contenido utilizado en los servicios de Digbee?",
+          "answer": "Digbee conserva todos los derechos de propiedad intelectual sobre la plataforma y su contenido. A los usuarios se les otorga el derecho de usar el contenido solo para fines comerciales internos relacionados con actividades mineras y ESG. El contenido no puede transferirse ni venderse a terceros."
+        },
+        {
+          "question": "¿Quién es responsable de los datos de clientes y proyectos?",
+          "answer": "Tú eres completamente responsable de la legalidad, precisión y adecuación de los datos de proyectos y ESG que subas. Esto incluye asegurar que no se infrinjan derechos de propiedad intelectual o privacidad y obtener los consentimientos necesarios. Digbee no está obligado a revisar el contenido."
+        },
+        {
+          "question": "¿Cómo utiliza Digbee los datos de los clientes?",
+          "answer": "Digbee puede usar datos desidentificados para análisis de tendencias de la industria, investigación estadística y mejora de servicios. Los datos individuales de clientes o proyectos no se divulgarán."
+        }
+      ]
+    }
+  ]
+}

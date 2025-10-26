@@ -1,0 +1,49 @@
+
+{
+  "hero": {
+    "title": "{website.name} Features",
+    "subtitle": "Enhancing Mining Sustainability with Cutting-Edge Solutions"
+  },
+  "features": {
+    "title": "Our Features",
+    "categories": ["Sustainability Tracking", "Stakeholder Engagement", "Compliance Management", "Data Analytics"],
+    "items": [
+      {
+        "id": 1,
+        "title": "Real-Time Sustainability Monitoring",
+        "description": "Track environmental metrics like water usage and emissions in real-time.\nAutomated reports meet global ESG standards effortlessly.\nCustom dashboards adapt to your mine's unique needs.\nMobile access ensures management on the go.",
+        "author": "Lucas Andrade",
+        "date": "September 15, 2025",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn9GcT7LbNJ1YEMo7XBqHI_rZLvBBLxnABQsKseOQ&s",
+        "category": "Sustainability Tracking"
+      },
+      {
+        "id": 2,
+        "title": "Stakeholder Communication Platforms",
+        "description": "Facilitate transparent communication with communities and investors.\nMap and strengthen local relationships with ease.\nOnline directories keep stakeholders connected.\nMobile updates provide real-time engagement.",
+        "author": "Isabella Rossi",
+        "date": "September 14, 2025",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn9GcTUao6cSb0AIKWntzW4jm7gCY5d-dZS3cYKyg&s",
+        "category": "Stakeholder Engagement"
+      },
+      {
+        "id": 3,
+        "title": "Automated Compliance Checks",
+        "description": "Automate checks against 25+ global ESG standards.\nSecure data storage with regular backups.\nReceive alerts for upcoming regulatory deadlines.\nEnsure legal adherence with ease.",
+        "author": "David Li",
+        "date": "September 13, 2025",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn9GcRhg2K8pw24AaxhXYD94CwmJyuvLwL09ORzWQ&s",
+        "category": "Compliance Management"
+      },
+      {
+        "id": 4,
+        "title": "Advanced Data Analytics",
+        "description": "Predict sustainability trends with advanced analytics.\nVisualize complex data sets for better insights.\nBenchmark performance against industry peers.\nEmpower decisions with actionable data.",
+        "author": "Chloe Nguyen",
+        "date": "September 12, 2025",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn9GcQScjmMXuwO4l8AJ-X6r8kLJcsecyokVB8v5w&s",
+        "category": "Data Analytics"
+      }
+    ]
+  }
+}

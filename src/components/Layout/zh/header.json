@@ -1,0 +1,24 @@
+{
+  "logoAlt": "Digbee 标志",
+  "nav": {
+    "newsEvents": "新闻与活动",
+    "about": "关于我们",
+    "faqs": "常见问题",
+    "pricing": "定价",
+    "support": "支持",
+    "contact": "联系我们",
+    "home": "首页",
+    "exploreMiningData": "探索采矿数据",
+    "exploreDigbeeESG": "探索 Digbee ESG",
+    "signup": "注册",
+    "login": "登录",
+    "whyOrganizationsUseDigbee": "为什么组织选择我们",
+    "bookADemo": "预约演示",
+    "registerForFree": "免费注册",
+    "logout": "退出登录"
+  },
+  "languageSelector": {
+    "heading": "语言",
+    "changeLanguageLabel": "切换语言"
+  }
+}

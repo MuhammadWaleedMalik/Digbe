@@ -1,0 +1,251 @@
+{
+  "page1": {
+    "title": "您专属的矿业ESG和数据平台。",
+    "subtitle": "Digbee帮助矿业公司成功测量、管理和披露其ESG评级。",
+    "description": "并为投资者和其他利益相关者提供评估矿业数据的更大透明度和准确性。",
+    "cta1": {
+      "text": "为什么选择我们？",
+      "to": "/about"
+    },
+    "cta2": {
+      "text": "了解更多",
+      "to": "/about"
+    }
+  },
+  "page2": {
+    "title": "我们的产品与解决方案",
+    "features": [
+      {
+        "title": "全面分析",
+        "description": "一个免费访问的在线工具，允许各种规模的矿业公司向一组针对矿业设计的、适当规模且面向未来的ESG框架披露其ESG活动——映射到25个以上的全球标准，并得到主要利益相关者的认可。",
+        "image": "https://digbee.com/assets/cardDigbeeESG-f635dbf4.png",
+        "cta": {
+          "text": "探索分析",
+          "to": "/analytics"
+        }
+      },
+      {
+        "title": "无缝集成",
+        "description": "轻松连接您现有的系统和工具，以简化ESG数据管理和报告流程。",
+        "image": "",
+        "cta": {
+          "text": "查看集成",
+          "to": "/analytics"
+        }
+      }
+    ]
+  },
+  "page3": {
+    "title": "最近的矿业ESG披露",
+    "partners": [
+      {
+        "name": "公司A",
+        "logo": ""
+      },
+      {
+        "name": "公司B",
+        "logo": ""
+      },
+      {
+        "name": "公司C",
+        "logo": ""
+      },
+      {
+        "name": "公司D",
+        "logo": ""
+      },
+      {
+        "name": "公司E",
+        "logo": ""
+      },
+      {
+        "name": "公司F",
+        "logo": ""
+      },
+      {
+        "name": "公司G",
+        "logo": ""
+      },
+      {
+        "name": "公司H",
+        "logo": ""
+      },
+      {
+        "name": "公司I",
+        "logo": ""
+      },
+      {
+        "name": "公司J",
+        "logo": ""
+      },
+      {
+        "name": "公司K",
+        "logo": ""
+      },
+      {
+        "name": "公司L",
+        "logo": ""
+      }
+    ]
+  },
+  "page4": {
+    "title": "我们客户的声音",
+    "testimonials": [
+      {
+        "name": "约翰·史密斯",
+        "role": "TechCorp CEO",
+        "comment": "这个平台彻底改变了我们的业务运营，显著提高了我们的效率。",
+        "image": ""
+      },
+      {
+        "name": "莎拉·约翰逊",
+        "role": "Innovate Inc CTO",
+        "comment": "支持团队非常出色，平台极其可靠。",
+        "image": ""
+      },
+      {
+        "name": "迈克尔·布朗",
+        "role": "Global Solutions 运营总监",
+        "comment": "自从实施这个解决方案以来，我们的 productivity 提高了40%。",
+        "image": ""
+      },
+      {
+        "name": "艾米丽·戴维斯",
+        "role": "FutureTech IT经理",
+        "comment": "无缝集成功能为我们节省了无数小时的手动工作。",
+        "image": ""
+      },
+      {
+        "name": "大卫·威尔逊",
+        "role": "Enterprise Co 财务总监",
+        "comment": "使用这个平台后的第一个季度就明显看到了投资回报。",
+        "image": ""
+      }
+    ]
+  },
+  "page5": {
+    "title": "我们如何帮助您？",
+    "options": [
+      {
+        "title": "我是一家矿业公司",
+        "description": "为各种规模的矿业运营量身定制的解决方案。",
+        "icon": "",
+        "cta": {
+          "text": "探索矿业解决方案",
+          "to": "/mining"
+        }
+      },
+      {
+        "title": "我是一位投资者",
+        "description": "为投资专业人士提供的工具和洞见。",
+        "icon": "",
+        "cta": {
+          "text": "查看投资者资源",
+          "to": "/investor"
+        }
+      }
+    ]
+  },
+  "page6": {
+    "title": "这是什么？Digbee为矿业部门提供的ESG披露和评级平台",
+    "points": [
+      {
+        "text": "获取适合目的的蓝图来指导您的ESG路线图"
+      },
+      {
+        "text": "轻松披露您矿业公司的ESG活动"
+      },
+      {
+        "text": "获得独立且可信的评估"
+      },
+      {
+        "text": "与投资者沟通并解锁资本访问"
+      },
+      {
+        "text": "跟踪并比较您公司的ESG表现"
+      }
+    ]
+  },
+  "page7": {
+    "title": "矿业ESG的最新动态",
+    "blogs": [
+      {
+        "title": "中小型矿业公司可持续性报告的虚假承诺：对目的和透明度的呼吁",
+        "date": "2023年7月15日",
+        "excerpt": "矿业中的可持续性报告往往缺乏标准化、清晰的指标和平衡的透明度。它们通常不是提供真实洞见，而是作为内部营销工具。为建立信任和价值，这些报告需要明确的目标、诚实的报告和行业标准。",
+        "image": "",
+        "readTime": "5分钟阅读",
+        "url": "/blogs"
+      }
+    ]
+  },
+  "page8": {
+    "title": "想了解更多？",
+    "subtitle": "Digbee内容中心是您获取所有与矿业ESG相关内容的来源。",
+    "cta": {
+      "text": "开始您的旅程",
+      "to": "/signup"
+    }
+  },
+  "page9": {
+    "title": "订阅我们的每月‘更美好的矿业’新闻简讯",
+    "subtitle": "接收免费的每月电子邮件更新，涵盖矿业ESG、可持续性等内容。",
+    "cta": {
+      "text": "订阅",
+      "to": "/signup"
+    }
+  },
+  "page10": {
+    "title": "我们的利益相关者",
+    "stakeholders": [
+      {
+        "name": "利益相关者1",
+        "logo": ""
+      },
+      {
+        "name": "利益相关者2",
+        "logo": ""
+      },
+      {
+        "name": "利益相关者3",
+        "logo": ""
+      },
+      {
+        "name": "利益相关者4",
+        "logo": ""
+      },
+      {
+        "name": "利益相关者5",
+        "logo": ""
+      },
+      {
+        "name": "利益相关者6",
+        "logo": ""
+      },
+      {
+        "name": "利益相关者7",
+        "logo": ""
+      },
+      {
+        "name": "利益相关者8",
+        "logo": ""
+      },
+      {
+        "name": "利益相关者9",
+        "logo": ""
+      },
+      {
+        "name": "利益相关者10",
+        "logo": ""
+      },
+      {
+        "name": "利益相关者11",
+        "logo": ""
+      },
+      {
+        "name": "利益相关者12",
+        "logo": ""
+      }
+    ]
+  }
+}

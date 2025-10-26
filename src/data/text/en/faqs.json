@@ -1,0 +1,86 @@
+{
+  "lastUpdated": "Last Updated: September 15, 2025",
+  "sections": [
+    {
+      "title": "1. Introduction",
+      "faqs": [
+        {
+          "question": "What is Digbee?",
+          "answer": "Digbee is a technology platform dedicated to the mining industry, offering services to enhance ESG (Environmental, Social, and Governance) disclosure, risk mitigation, and transparency. Our flagship product, Digbee ESG, provides industry-endorsed frameworks for ESG reporting, alongside tools like a comprehensive mining database, submission management, and tailored solutions to improve sustainability and compliance in mining operations."
+        },
+        {
+          "question": "How are the Terms of Service updated?",
+          "answer": "The Terms of Service may be updated periodically. Revised terms will be posted at https://digbee.com/terms. Continued use of Digbee’s services constitutes acceptance of the updated terms. Significant changes will be communicated via the platform’s login area or the registered email address."
+        }
+      ]
+    },
+    {
+      "title": "2. About Our Services",
+      "faqs": [
+        {
+          "question": "What are the main services offered by Digbee?",
+          "answer": "Digbee offers the Digbee ESG platform for standardized ESG disclosures, a comprehensive mining database for project and company profiles, risk mitigation tools, and transparency-enhancing solutions. These services support mining companies in achieving sustainability and compliance. For more details, visit https://digbee.com."
+        },
+        {
+          "question": "How are service features modified?",
+          "answer": "Digbee reserves the right, at its sole discretion, to upgrade, maintain, modify, add, remove, or improve services to enhance user experience or introduce new features. If a change significantly impacts the services, users may be notified in advance."
+        }
+      ]
+    },
+    {
+      "title": "3. Account and Usage",
+      "faqs": [
+        {
+          "question": "What information is required to create an account?",
+          "answer": "To create an account, you must provide accurate information, including your name, company details, email address, and, for certain services, financial or compliance-related details to meet regulatory requirements. This information ensures compliance with industry standards and ‘Know Your Customer’ procedures."
+        },
+        {
+          "question": "How is account security managed?",
+          "answer": "You are responsible for securing your account. Set a strong password and do not share it with third parties. Digbee is not liable for unauthorized actions or losses resulting from shared account information. If you suspect a security breach, contact support@digbee.com immediately."
+        },
+        {
+          "question": "How can I cancel the service?",
+          "answer": "You may terminate the service with 30 days’ written notice via your account or by contacting support@digbee.com. Fees for the current service period are non-refundable. Upon termination, access to your account and related data will end immediately."
+        },
+        {
+          "question": "How does the ESG submission process work?",
+          "answer": "Digbee’s ESG submission process allows registered mining companies to select questionnaires based on project stages (e.g., exploration, development), agree to terms, and complete guided submissions. The platform supports data entry and assessment, with support available at support@digbee.com."
+        },
+        {
+          "question": "What is the Acceptable Use Policy?",
+          "answer": "The Acceptable Use Policy outlines rules for using Digbee’s services, prohibiting illegal activities, rights violations, or uploading malicious code. Review the policy at https://digbee.com/legal/aup. All users must comply with this policy."
+        }
+      ]
+    },
+    {
+      "title": "4. Fees and Payments",
+      "faqs": [
+        {
+          "question": "How are service fees billed?",
+          "answer": "Service fees include subscription fees (monthly or annual) and potential transaction-based fees for specific services. Fees are charged in USD, with details available at https://digbee.com. Billing occurs periodically based on the selected term."
+        },
+        {
+          "question": "Do subscriptions renew automatically?",
+          "answer": "Yes, subscriptions renew automatically unless canceled. Cancellation can be done through your account or by written notice to support@digbee.com. Simply deactivating the account does not cancel the subscription."
+        }
+      ]
+    },
+    {
+      "title": "5. Intellectual Property and Content",
+      "faqs": [
+        {
+          "question": "What are the rights regarding content used in Digbee’s services?",
+          "answer": "Digbee retains all intellectual property rights to the platform and its content. Users are granted rights to use content for internal business purposes related to mining and ESG activities. Content may not be transferred or sold to third parties."
+        },
+        {
+          "question": "Who is responsible for customer and project data?",
+          "answer": "You are fully responsible for the legality, accuracy, and appropriateness of project and ESG data uploaded. This includes ensuring no infringement of intellectual property or privacy rights and obtaining necessary consents. Digbee is not obligated to review content."
+        },
+        {
+          "question": "How does Digbee use customer data?",
+          "answer": "Digbee may use de-identified data for industry trend analysis, statistical research, and service improvement. Individual customer or project data will not be disclosed."
+        }
+      ]
+    }
+  ]
+}

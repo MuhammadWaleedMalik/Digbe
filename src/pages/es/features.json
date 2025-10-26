@@ -1,0 +1,49 @@
+
+{
+  "hero": {
+    "title": "{website.name} Características",
+    "subtitle": "Mejorando la Sostenibilidad Minera con Soluciones de Vanguardia"
+  },
+  "features": {
+    "title": "Nuestras Características",
+    "categories": ["Seguimiento de Sostenibilidad", "Participación de Interesados", "Gestión de Cumplimiento", "Análisis de Datos"],
+    "items": [
+      {
+        "id": 1,
+        "title": "Monitoreo de Sostenibilidad en Tiempo Real",
+        "description": "Rastree métricas ambientales como uso de agua y emisiones en tiempo real.\nLos informes automatizados cumplen fácilmente con estándares ESG globales.\nLos tableros personalizados se adaptan a las necesidades únicas de su mina.\nEl acceso móvil asegura gestión en cualquier momento.",
+        "author": "Lucas Andrade",
+        "date": "15 de septiembre de 2025",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn9GcT7LbNJ1YEMo7XBqHI_rZLvBBLxnABQsKseOQ&s",
+        "category": "Seguimiento de Sostenibilidad"
+      },
+      {
+        "id": 2,
+        "title": "Plataformas de Comunicación con Interesados",
+        "description": "Facilite la comunicación transparente con comunidades e inversores.\nMapear y fortalecer relaciones locales con facilidad.\nLos directorios en línea mantienen conectados a los interesados.\nLas actualizaciones móviles proporcionan participación en tiempo real.",
+        "author": "Isabella Rossi",
+        "date": "14 de septiembre de 2025",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn9GcTUao6cSb0AIKWntzW4jm7gCY5d-dZS3cYKyg&s",
+        "category": "Participación de Interesados"
+      },
+      {
+        "id": 3,
+        "title": "Verificaciones de Cumplimiento Automatizadas",
+        "description": "Automatice las verificaciones contra 25+ estándares ESG globales.\nAlmacenamiento de datos seguro con copias de seguridad regulares.\nReciba alertas para plazos regulatorios próximos.\nAsegure la adherencia legal con facilidad.",
+        "author": "David Li",
+        "date": "13 de septiembre de 2025",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn9GcRhg2K8pw24AaxhXYD94CwmJyuvLwL09ORzWQ&s",
+        "category": "Gestión de Cumplimiento"
+      },
+      {
+        "id": 4,
+        "title": "Análisis de Datos Avanzado",
+        "description": "Prediga tendencias de sostenibilidad con análisis avanzados.\nVisualice conjuntos de datos complejos para mejores insights.\nCompare el rendimiento con pares de la industria.\nEmpodere decisiones con datos accionables.",
+        "author": "Chloe Nguyen",
+        "date": "12 de septiembre de 2025",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn9GcQScjmMXuwO4l8AJ-X6r8kLJcsecyokVB8v5w&s",
+        "category": "Análisis de Datos"
+      }
+    ]
+  }
+}

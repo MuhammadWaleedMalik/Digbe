@@ -1,0 +1,24 @@
+{
+  "logoAlt": "Digbee ロゴ",
+  "nav": {
+    "newsEvents": "ニュース & イベント",
+    "about": "会社概要",
+    "faqs": "よくある質問",
+    "pricing": "料金",
+    "support": "サポート",
+    "contact": "お問い合わせ",
+    "home": "ホーム",
+    "exploreMiningData": "鉱業データを探索",
+    "exploreDigbeeESG": "Digbee ESG を探索",
+    "signup": "サインアップ",
+    "login": "ログイン",
+    "whyOrganizationsUseDigbee": "組織が私たちを選ぶ理由",
+    "bookADemo": "デモを予約",
+    "registerForFree": "無料登録",
+    "logout": "ログアウト"
+  },
+  "languageSelector": {
+    "heading": "言語",
+    "changeLanguageLabel": "言語を変更"
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "lastUpdated": "Última actualización: 15 de septiembre de 2025",
+  "hero": {
+    "title": "Elige Tu Plan de Digbee",
+    "subtitle": "Selecciona un plan de precios para potenciar tus operaciones mineras con herramientas para la divulgación de ESG, mitigación de riesgos y transparencia."
+  },
+  "pricing": {
+    "title": "Planes de Precios",
+    "description": "Explora nuestros planes de precios flexibles para apoyar tus necesidades mineras y de ESG.\nElige un plan que se ajuste a tus objetivos.\nRecibe confirmaciones por correo electrónico al suscribirte.\nComienza a mejorar tus operaciones mineras hoy.",
+    "plans": [
+      {
+        "id": 1,
+        "name": "Plan Básico",
+        "price": "$49/mes",
+        "features": [
+          "Presentación de ESG para hasta 3 proyectos/mes",
+          "Acceso básico a la base de datos minera",
+          "Herramientas estándar de mitigación de riesgos",
+          "Soporte por correo electrónico"
+        ],
+        "buttonText": "Seleccionar Plan Básico"
+      },
+      {
+        "id": 2,
+        "name": "Plan Pro",
+        "price": "$149/mes",
+        "features": [
+          "Presentaciones de ESG ilimitadas",
+          "Acceso completo a la base de datos minera",
+          "Herramientas avanzadas de mitigación de riesgos",
+          "Soporte prioritario"
+        ],
+        "buttonText": "Seleccionar Plan Pro"
+      },
+      {
+        "id": 3,
+        "name": "Plan Premium",
+        "price": "$299/mes",
+        "features": [
+          "Presentaciones de ESG ilimitadas",
+          "Base de datos minera completa + análisis",
+          "Suite integral de mitigación de riesgos",
+          "Soporte dedicado + incorporación"
+        ],
+        "buttonText": "Seleccionar Plan Premium"
+      }
+    ],
+    "form": {
+      "title": "Suscribirse a un Plan",
+      "subtitle": "Completa el formulario a continuación para suscribirte a un plan de Digbee. Recibirás una confirmación por correo electrónico al suscribirte.",
+      "fields": {
+        "companyName": "Nombre de la Empresa",
+        "plan": "Plan de Precios",
+        "submit": "Suscribirse Ahora"
+      }
+    }
+  },
+  "benefits": {
+    "title": "¿Por Qué Elegir un Plan con Digbee?",
+    "items": [
+      {
+        "id": 1,
+        "title": "Suscripciones Seguras",
+        "description": "Suscríbete con confianza utilizando la plataforma segura de Digbee.\nTodas las transacciones están encriptadas.\nTu información está protegida.\nApoya tus operaciones mineras de manera segura.",
+        "icon": "dollar"
+      },
+      {
+        "id": 2,
+        "title": "Mejorar el Desempeño ESG",
+        "description": "Nuestros planes proporcionan herramientas para mejorar la divulgación de ESG y la sostenibilidad.\nGestiona presentaciones de proyectos.\nFortalecer la transparencia.\nCrece con Digbee.",
+        "icon": "heart"
+      },
+      {
+        "id": 3,
+        "title": "Experiencia Fluida",
+        "description": "Elige un plan en pocos clics con Digbee.\nFunciones personalizadas para empresas mineras.\nRecibe confirmaciones por correo electrónico al instante.\nApoya tus objetivos ESG sin esfuerzo.",
+        "icon": "star"
+      }
+    ]
+  }
+}

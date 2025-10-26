@@ -1,0 +1,81 @@
+{
+  "lastUpdated": "Last Updated: September 15, 2025",
+  "hero": {
+    "title": "Choose Your Digbee Plan",
+    "subtitle": "Select a pricing plan to empower your mining operations with tools for ESG disclosure, risk mitigation, and transparency."
+  },
+  "pricing": {
+    "title": "Pricing Plans",
+    "description": "Explore our flexible pricing plans to support your mining and ESG needs.\nChoose a plan that fits your goals.\nGet email confirmations upon subscription.\nStart enhancing your mining operations today.",
+    "plans": [
+      {
+        "id": 1,
+        "name": "Basic Plan",
+        "price": "$49/month",
+        "features": [
+          "ESG Submission for up to 3 projects/month",
+          "Basic Mining Database Access",
+          "Standard Risk Mitigation Tools",
+          "Email Support"
+        ],
+        "buttonText": "Select Basic Plan"
+      },
+      {
+        "id": 2,
+        "name": "Pro Plan",
+        "price": "$149/month",
+        "features": [
+          "Unlimited ESG Submissions",
+          "Full Mining Database Access",
+          "Advanced Risk Mitigation Tools",
+          "Priority Support"
+        ],
+        "buttonText": "Select Pro Plan"
+      },
+      {
+        "id": 3,
+        "name": "Premium Plan",
+        "price": "$299/month",
+        "features": [
+          "Unlimited ESG Submissions",
+          "Full Mining Database + Analytics",
+          "Comprehensive Risk Mitigation Suite",
+          "Dedicated Support + Onboarding"
+        ],
+        "buttonText": "Select Premium Plan"
+      }
+    ],
+    "form": {
+      "title": "Subscribe to a Plan",
+      "subtitle": "Complete the form below to subscribe to a Digbee plan. You'll receive an email confirmation upon subscription.",
+      "fields": {
+        "companyName": "Company Name",
+        "plan": "Pricing Plan",
+        "submit": "Subscribe Now"
+      }
+    }
+  },
+  "benefits": {
+    "title": "Why Choose a Plan with Digbee?",
+    "items": [
+      {
+        "id": 1,
+        "title": "Secure Subscriptions",
+        "description": "Subscribe with confidence using Digbee's secure platform.\nAll transactions are encrypted.\nYour information is protected.\nSupport your mining operations safely.",
+        "icon": "dollar"
+      },
+      {
+        "id": 2,
+        "title": "Enhance ESG Performance",
+        "description": "Our plans provide tools to improve ESG disclosures and sustainability.\nManage project submissions.\nStrengthen transparency.\nGrow with Digbee.",
+        "icon": "heart"
+      },
+      {
+        "id": 3,
+        "title": "Seamless Experience",
+        "description": "Choose a plan in a few clicks with Digbee.\nTailored features for mining companies.\nReceive email confirmations instantly.\nSupport your ESG goals effortlessly.",
+        "icon": "star"
+      }
+    ]
+  }
+}

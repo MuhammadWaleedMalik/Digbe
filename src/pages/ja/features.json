@@ -1,0 +1,49 @@
+
+{
+  "hero": {
+    "title": "{website.name} 機能",
+    "subtitle": "最先端ソリューションで鉱業の持続可能性を向上"
+  },
+  "features": {
+    "title": "私たちの機能",
+    "categories": ["持続可能性追跡", "利害関係者参加", "コンプライアンス管理", "データ分析"],
+    "items": [
+      {
+        "id": 1,
+        "title": "リアルタイム持続可能性モニタリング",
+        "description": "水使用量や排出量などの環境指標をリアルタイムで追跡。\n自動レポートがグローバルESG基準を簡単に満たします。\nカスタムダッシュボードが鉱山の独自ニーズに適応。\nモバイルアクセスでいつでも管理が可能。",
+        "author": "Lucas Andrade",
+        "date": "2025年9月15日",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn9GcT7LbNJ1YEMo7XBqHI_rZLvBBLxnABQsKseOQ&s",
+        "category": "持続可能性追跡"
+      },
+      {
+        "id": 2,
+        "title": "利害関係者コミュニケーション plataforma",
+        "description": "コミュニティや投資家との透明なコミュニケーションを促進。\n地元関係のマッピングと強化が簡単。\nオンラインディレクトリが利害関係者を接続。\nモバイルアップデートでリアルタイム参加を提供。",
+        "author": "Isabella Rossi",
+        "date": "2025年9月14日",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn9GcTUao6cSb0AIKWntzW4jm7gCY5d-dZS3cYKyg&s",
+        "category": "利害関係者参加"
+      },
+      {
+        "id": 3,
+        "title": "自動化コンプライアンスチェック",
+        "description": "25以上のグローバルESG基準に対する自動チェック。\n定期的なバックアップ付きの安全なデータ保存。\n規制期限前のアラートを受け取る。\n簡単に法的遵守を確保。",
+        "author": "David Li",
+        "date": "2025年9月13日",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn9GcRhg2K8pw24AaxhXYD94CwmJyuvLwL09ORzWQ&s",
+        "category": "コンプライアンス管理"
+      },
+      {
+        "id": 4,
+        "title": "高度なデータ分析",
+        "description": "高度な分析で持続可能性のトレンドを予測。\n複雑なデータセットを視覚化して洞察を深める。\n業界ピアとのベンチマークで性能を評価。\n行動可能なデータで意思決定を強化。",
+        "author": "Chloe Nguyen",
+        "date": "2025年9月12日",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn9GcQScjmMXuwO4l8AJ-X6r8kLJcsecyokVB8v5w&s",
+        "category": "データ分析"
+      }
+    ]
+  }
+}
