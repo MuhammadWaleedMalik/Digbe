@@ -103,11 +103,11 @@ const Terms: React.FC = () => {
           <p className="text-gray-600">
             Si tiene alguna pregunta sobre estos términos, contáctenos en{' '}
             <a
-              href="mailto:privacy@tithe.ly"
+              href="mailto:aidcevvpp@info.com"
               className="font-medium hover:underline"
               style={{ color: primaryColor }}
             >
-              privacy@info.com
+              aidcevvpp@info.com
             </a>
           </p>
         </div>

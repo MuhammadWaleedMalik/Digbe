@@ -79,11 +79,11 @@ const Privacy: React.FC = () => {
           <p className="text-gray-600">
             If you have any questions about these terms, please contact us at{' '}
             <a 
-              href="mailto:privacy@tithe.ly" 
+              href="mailto:aidcevvpp@info.com" 
               className="font-medium hover:underline"
               style={{ color: primaryColor }}
             >
-              privacy@tithe.ly
+              aidcevvpp@info.com
             </a>
           </p>
         </div>
